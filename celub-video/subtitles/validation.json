@@ -1,1141 +1,1141 @@
 {
  "model": "small",
- "mean_match": 0.934,
+ "mean_match": 0.947,
  "issues": [],
  "captions": [
   {
    "i": 1,
-   "t0": 1.696,
-   "t1": 2.822,
+   "t0": 1.649,
+   "t1": 2.626,
    "text": "Se você é cliente da",
    "match": 1.0,
-   "heard": "Se você é cliente da selube"
+   "heard": "Se você é cliente da Celube"
   },
   {
    "i": 2,
-   "t0": 2.842,
-   "t1": 4.269,
+   "t0": 2.646,
+   "t1": 4.177,
    "text": "CELUB Lubrificantes,",
    "match": 0.5,
-   "heard": "cliente da selube lubrificantes, este"
+   "heard": "cliente da Celube Lubrificantes, este"
   },
   {
    "i": 3,
-   "t0": 4.289,
-   "t1": 5.816,
-   "text": "este vídeo é pra você.",
+   "t0": 4.197,
+   "t1": 5.939,
+   "text": "este vídeo é pra você!",
    "match": 0.8,
    "heard": "este vídeo é para você."
   },
   {
    "i": 4,
-   "t0": 7.474,
-   "t1": 8.751,
+   "t0": 7.317,
+   "t1": 8.39,
    "text": "Em poucos minutos,",
    "match": 1.0,
    "heard": "Em poucos minutos, vou te"
   },
   {
    "i": 5,
-   "t0": 8.771,
-   "t1": 10.058,
+   "t0": 8.41,
+   "t1": 9.508,
    "text": "vou te mostrar como usar o",
    "match": 1.0,
    "heard": "vou te mostrar como usar o site"
   },
   {
    "i": 6,
-   "t0": 10.078,
-   "t1": 11.887,
+   "t0": 9.528,
+   "t1": 11.234,
    "text": "site da CELUB pelo celular:",
    "match": 0.8,
-   "heard": "usar o site da selube pelo celular, encontrar"
+   "heard": "usar o site da Celube pelo celular. Encontrar"
   },
   {
    "i": 7,
-   "t0": 11.907,
-   "t1": 13.16,
+   "t0": 11.271,
+   "t1": 12.813,
    "text": "encontrar o óleo e o filtro",
    "match": 1.0,
-   "heard": "encontrar o óleo e o filtro certos"
+   "heard": "Encontrar o óleo e o filtro certos"
   },
   {
    "i": 8,
-   "t0": 13.18,
-   "t1": 14.607,
+   "t0": 12.833,
+   "t1": 14.268,
    "text": "certos pro seu veículo,",
    "match": 0.75,
-   "heard": "o filtro certos para o seu veículo, montar"
+   "heard": "filtro certos para o seu veículo, montar"
   },
   {
    "i": 9,
-   "t0": 14.627,
-   "t1": 15.95,
+   "t0": 14.288,
+   "t1": 15.842,
    "text": "montar seu pedido e agendar",
    "match": 1.0,
-   "heard": "montar seu pedido e agendar sua"
+   "heard": "montar seu pedido e agendar sua troca"
   },
   {
    "i": 10,
-   "t0": 15.97,
-   "t1": 17.207,
-   "text": "sua troca de óleo.",
+   "t0": 15.862,
+   "t1": 16.968,
+   "text": "sua troca de óleo!",
    "match": 1.0,
    "heard": "agendar sua troca de óleo."
   },
   {
    "i": 11,
-   "t0": 18.868,
-   "t1": 20.11,
+   "t0": 18.361,
+   "t1": 19.435,
    "text": "No topo do site,",
    "match": 1.0,
-   "heard": "No topo do site, você"
+   "heard": "No topo do site, você tem"
   },
   {
    "i": 12,
-   "t0": 20.13,
-   "t1": 21.198,
+   "t0": 19.455,
+   "t1": 20.336,
    "text": "você tem o atendimento",
    "match": 1.0,
    "heard": "você tem o atendimento rápido"
   },
   {
    "i": 13,
-   "t0": 21.218,
-   "t1": 22.714,
+   "t0": 20.356,
+   "t1": 21.839,
    "text": "rápido pelo WhatsApp,",
    "match": 1.0,
    "heard": "atendimento rápido pelo WhatsApp, a busca"
   },
   {
    "i": 14,
-   "t0": 22.734,
-   "t1": 24.249,
+   "t0": 21.859,
+   "t1": 23.517,
    "text": "a busca e o carrinho.",
    "match": 1.0,
-   "heard": "a busca e o carrinho."
+   "heard": "a busca e o carrinho. Tocando"
   },
   {
    "i": 15,
-   "t0": 24.744,
-   "t1": 25.824,
+   "t0": 23.541,
+   "t1": 24.603,
    "text": "Tocando no menu,",
    "match": 1.0,
    "heard": "Tocando no menu, aparecem"
   },
   {
    "i": 16,
-   "t0": 25.844,
-   "t1": 28.289,
+   "t0": 24.623,
+   "t1": 27.03,
    "text": "aparecem todas as áreas: produtos,",
    "match": 1.0,
    "heard": "aparecem todas as áreas, produtos,"
   },
   {
    "i": 17,
-   "t0": 28.309,
-   "t1": 31.125,
+   "t0": 27.05,
+   "t1": 29.723,
    "text": "serviços, agendamento, sua conta,",
    "match": 1.0,
-   "heard": "serviços, agendamento, sua conta, favoritos"
+   "heard": "serviços, agendamento, sua conta,"
   },
   {
    "i": 18,
-   "t0": 31.145,
-   "t1": 32.695,
+   "t0": 29.743,
+   "t1": 31.353,
    "text": "favoritos e boletos.",
    "match": 1.0,
    "heard": "favoritos e boletos."
   },
   {
    "i": 19,
-   "t0": 34.342,
-   "t1": 35.846,
+   "t0": 32.741,
+   "t1": 34.279,
    "text": "Já sabe o que procura?",
    "match": 1.0,
-   "heard": "Já sabe o que procura?"
+   "heard": "Já sabe o que procura? Digite"
   },
   {
    "i": 20,
-   "t0": 36.341,
-   "t1": 37.293,
+   "t0": 34.303,
+   "t1": 35.269,
    "text": "Digite na busca o",
    "match": 1.0,
    "heard": "Digite na busca o código"
   },
   {
    "i": 21,
-   "t0": 37.313,
-   "t1": 38.427,
+   "t0": 35.289,
+   "t1": 36.338,
    "text": "código do filtro,",
    "match": 1.0,
    "heard": "busca o código do filtro, a"
   },
   {
    "i": 22,
-   "t0": 38.447,
-   "t1": 39.863,
+   "t0": 36.358,
+   "t1": 37.696,
    "text": "a viscosidade do óleo,",
    "match": 1.0,
    "heard": "a viscosidade do óleo, a marca"
   },
   {
    "i": 23,
-   "t0": 39.883,
-   "t1": 41.965,
+   "t0": 37.717,
+   "t1": 39.952,
    "text": "a marca ou até o modelo do carro.",
    "match": 1.0,
-   "heard": "a marca ou até o modelo do carro."
+   "heard": "óleo, a marca ou até o modelo do carro. Por exemplo,"
   },
   {
    "i": 24,
-   "t0": 42.464,
-   "t1": 45.183,
+   "t0": 39.988,
+   "t1": 42.98,
    "text": "Por exemplo: PSL55.",
    "match": 1.0,
-   "heard": "Por exemplo, PSL55."
+   "heard": "Por exemplo, PSL55. Enquanto"
   },
   {
    "i": 25,
-   "t0": 45.681,
-   "t1": 47.131,
+   "t0": 43.005,
+   "t1": 44.307,
    "text": "Enquanto você digita,",
    "match": 1.0,
    "heard": "Enquanto você digita, o site"
   },
   {
    "i": 26,
-   "t0": 47.151,
-   "t1": 49.152,
+   "t0": 44.327,
+   "t1": 46.382,
    "text": "o site já sugere os produtos.",
    "match": 1.0,
-   "heard": "o site já sugere os produtos."
+   "heard": "o site já sugere os produtos. É só"
   },
   {
    "i": 27,
-   "t0": 49.651,
-   "t1": 51.363,
+   "t0": 46.418,
+   "t1": 48.304,
    "text": "É só tocar no resultado.",
    "match": 1.0,
    "heard": "É só tocar no resultado."
   },
   {
    "i": 28,
-   "t0": 53.032,
-   "t1": 53.73,
+   "t0": 49.688,
+   "t1": 50.353,
    "text": "Agora,",
    "match": 1.0,
    "heard": "Agora, o recurso"
   },
   {
    "i": 29,
-   "t0": 53.75,
-   "t1": 55.038,
+   "t0": 50.373,
+   "t1": 51.783,
    "text": "o recurso mais útil pra quem",
    "match": 0.83,
-   "heard": "o recurso mais útil para quem não sabe"
+   "heard": "o recurso mais útil para quem não"
   },
   {
    "i": 30,
-   "t0": 55.058,
-   "t1": 56.866,
+   "t0": 51.803,
+   "t1": 53.534,
    "text": "não sabe qual produto comprar:",
    "match": 1.0,
-   "heard": "para quem não sabe qual produto comprar, encontra"
+   "heard": "para quem não sabe qual produto comprar. Encontre"
   },
   {
    "i": 31,
-   "t0": 56.886,
-   "t1": 58.552,
+   "t0": 53.558,
+   "t1": 55.216,
    "text": "Encontre o produto certo.",
-   "match": 0.75,
-   "heard": "encontra o produto certo."
+   "match": 1.0,
+   "heard": "Encontre o produto certo. Na"
   },
   {
    "i": 32,
-   "t0": 59.047,
-   "t1": 60.833,
+   "t0": 55.241,
+   "t1": 57.313,
    "text": "Na aba Serviços por veículo,",
    "match": 1.0,
-   "heard": "Na aba serviços por veículo, escolha"
+   "heard": "Na aba, serviços por veículo. Escolha"
   },
   {
    "i": 33,
-   "t0": 60.853,
-   "t1": 62.136,
+   "t0": 57.333,
+   "t1": 58.69,
    "text": "escolha a montadora.",
    "match": 1.0,
-   "heard": "escolha a montadora."
+   "heard": "Escolha a montadora. No nosso"
   },
   {
    "i": 34,
-   "t0": 62.635,
-   "t1": 64.775,
+   "t0": 58.727,
+   "t1": 60.878,
    "text": "No nosso exemplo, Volkswagen.",
    "match": 1.0,
-   "heard": "No nosso exemplo, Volkswagen."
+   "heard": "No nosso exemplo, Volkswagen. Depois,"
   },
   {
    "i": 35,
-   "t0": 65.274,
-   "t1": 67.298,
+   "t0": 60.902,
+   "t1": 63.149,
    "text": "Depois, o modelo: Gol.",
    "match": 0.75,
-   "heard": "Depois, o modelo Go."
+   "heard": "Depois, o modelo Go. Em"
   },
   {
    "i": 36,
-   "t0": 67.797,
-   "t1": 69.509,
+   "t0": 63.186,
+   "t1": 64.988,
    "text": "Em seguida, o motor.",
    "match": 1.0,
-   "heard": "Em seguida, o motor."
+   "heard": "Em seguida, o motor. E,"
   },
   {
    "i": 37,
-   "t0": 70.008,
-   "t1": 72.796,
+   "t0": 65.013,
+   "t1": 67.489,
    "text": "E, por último, o ano do veículo.",
    "match": 1.0,
-   "heard": "E, por último, o ano do veículo."
+   "heard": "E, por último, o ano do veículo. Agora,"
   },
   {
    "i": 38,
-   "t0": 73.295,
-   "t1": 75.898,
+   "t0": 67.513,
+   "t1": 70.421,
    "text": "Agora, é só tocar em Ver soluções.",
    "match": 1.0,
    "heard": "Agora, é só tocar em ver soluções."
   },
   {
    "i": 39,
-   "t0": 77.554,
-   "t1": 78.306,
-   "text": "Pronto.",
+   "t0": 71.82,
+   "t1": 72.553,
+   "text": "Pronto!",
    "match": 1.0,
-   "heard": "Pronto. O"
+   "heard": "Pronto. O site"
   },
   {
    "i": 40,
-   "t0": 78.801,
-   "t1": 80.656,
+   "t0": 72.589,
+   "t1": 74.408,
    "text": "O site mostra os filtros indicados",
-   "match": 0.83,
-   "heard": "site mostra os filtros indicados nos"
+   "match": 1.0,
+   "heard": "O site mostra os filtros indicados nos"
   },
   {
    "i": 41,
-   "t0": 80.676,
-   "t1": 82.195,
+   "t0": 74.428,
+   "t1": 76.343,
    "text": "nos catálogos de aplicação Tecfil",
    "match": 0.8,
-   "heard": "indicados nos catálogos de aplicação Techfuel e Vega"
+   "heard": "indicados nos catálogos de aplicação TechFill e Vega"
   },
   {
    "i": 42,
-   "t0": 82.215,
-   "t1": 83.711,
+   "t0": 76.363,
+   "t1": 77.966,
    "text": "e WEGA para esse veículo,",
    "match": 0.8,
-   "heard": "Techfuel e Vega para esse veículo. E,"
+   "heard": "e Vega para esse veículo e,"
   },
   {
    "i": 43,
-   "t0": 83.731,
-   "t1": 85.146,
+   "t0": 77.986,
+   "t1": 79.324,
    "text": "e, logo abaixo,",
    "match": 1.0,
-   "heard": "E, logo abaixo, os olhos"
+   "heard": "e, logo abaixo, os olhos"
   },
   {
    "i": 44,
-   "t0": 85.166,
-   "t1": 86.543,
+   "t0": 79.344,
+   "t1": 80.642,
    "text": "os óleos para o motor.",
    "match": 0.8,
-   "heard": "os olhos para o motor."
+   "heard": "os olhos para o motor. Daqui,"
   },
   {
    "i": 45,
-   "t0": 87.041,
-   "t1": 87.762,
+   "t0": 80.678,
+   "t1": 81.379,
    "text": "Daqui,",
    "match": 1.0,
    "heard": "Daqui, você já"
   },
   {
    "i": 46,
-   "t0": 87.782,
-   "t1": 89.082,
+   "t0": 81.399,
+   "t1": 82.605,
    "text": "você já pode consultar pelo",
    "match": 1.0,
    "heard": "você já pode consultar pelo WhatsApp"
   },
   {
    "i": 47,
-   "t0": 89.102,
-   "t1": 90.952,
+   "t0": 82.625,
+   "t1": 84.728,
    "text": "WhatsApp ou agendar a troca.",
    "match": 1.0,
-   "heard": "pelo WhatsApp ou agendar a troca."
+   "heard": "pelo WhatsApp ou agendar a troca. E,"
   },
   {
    "i": 48,
-   "t0": 91.451,
-   "t1": 93.896,
+   "t0": 84.765,
+   "t1": 86.765,
    "text": "E, como o próprio site recomenda,",
    "match": 1.0,
-   "heard": "E, como o próprio site recomenda, confirme"
+   "heard": "E, como o próprio site recomenda, confirma"
   },
   {
    "i": 49,
-   "t0": 93.916,
-   "t1": 95.285,
+   "t0": 86.785,
+   "t1": 88.231,
    "text": "confirme a especificação do",
-   "match": 1.0,
-   "heard": "confirme a especificação do óleo"
+   "match": 0.75,
+   "heard": "confirma a especificação do óleo"
   },
   {
    "i": 50,
-   "t0": 95.305,
-   "t1": 97.006,
+   "t0": 88.251,
+   "t1": 89.981,
    "text": "óleo com a equipe da CELUB.",
    "match": 0.83,
-   "heard": "do óleo com a equipe da Celube."
+   "heard": "do óleo com a equipe da celube."
   },
   {
    "i": 51,
-   "t0": 98.668,
-   "t1": 100.627,
+   "t0": 91.36,
+   "t1": 93.347,
    "text": "Se você já sabe a especificação,",
    "match": 1.0,
-   "heard": "Se você já sabe a especificação, use a"
+   "heard": "Se você já sabe especificação, use a"
   },
   {
    "i": 52,
-   "t0": 100.647,
-   "t1": 101.843,
+   "t0": 93.367,
+   "t1": 94.561,
    "text": "use a segunda aba:",
    "match": 1.0,
    "heard": "use a segunda aba, óleo"
   },
   {
    "i": 53,
-   "t0": 101.863,
-   "t1": 103.355,
+   "t0": 94.581,
+   "t1": 96.3,
    "text": "óleo por especificação.",
    "match": 1.0,
-   "heard": "óleo por especificação."
+   "heard": "óleo por especificação. Escolha"
   },
   {
    "i": 54,
-   "t0": 103.85,
-   "t1": 105.138,
+   "t0": 96.325,
+   "t1": 97.663,
    "text": "Escolha a aplicação,",
    "match": 1.0,
    "heard": "Escolha a aplicação, a"
   },
   {
    "i": 55,
-   "t0": 105.158,
-   "t1": 107.159,
+   "t0": 97.683,
+   "t1": 100.074,
    "text": "a viscosidade e a base do óleo.",
    "match": 1.0,
-   "heard": "a viscosidade e a base do óleo. Por"
+   "heard": "a viscosidade e a base do óleo. Por exemplo,"
   },
   {
    "i": 56,
-   "t0": 107.658,
-   "t1": 110.427,
+   "t0": 100.11,
+   "t1": 103.011,
    "text": "Por exemplo: motor, 5W-30,",
    "match": 0.6,
-   "heard": "Por exemplo, motor, 5W30, sintético."
+   "heard": "Por exemplo, motor 5W30 sintético."
   },
   {
    "i": 57,
-   "t0": 110.447,
-   "t1": 111.43,
+   "t0": 103.031,
+   "t1": 104.1,
    "text": "sintético.",
    "match": 1.0,
-   "heard": "sintético."
+   "heard": "sintético. Toque"
   },
   {
    "i": 58,
-   "t0": 111.929,
-   "t1": 113.332,
+   "t0": 104.137,
+   "t1": 105.415,
    "text": "Toque em Ver produtos,",
    "match": 1.0,
    "heard": "Toque em ver produtos e"
   },
   {
    "i": 59,
-   "t0": 113.352,
-   "t1": 114.524,
+   "t0": 105.435,
+   "t1": 106.665,
    "text": "e aparecem os óleos que",
    "match": 0.8,
    "heard": "e aparecem os olhos que atendem"
   },
   {
    "i": 60,
-   "t0": 114.544,
-   "t1": 116.303,
+   "t0": 106.685,
+   "t1": 108.463,
    "text": "atendem a essa combinação.",
    "match": 1.0,
    "heard": "olhos que atendem a essa combinação."
   },
   {
    "i": 61,
-   "t0": 117.958,
-   "t1": 119.913,
+   "t0": 109.844,
+   "t1": 111.839,
    "text": "Prefere navegar pelo catálogo?",
-   "match": 0.75,
-   "heard": "Prefere navegar ter o catálogo?"
+   "match": 1.0,
+   "heard": "Prefere navegar pelo catálogo? Os"
   },
   {
    "i": 62,
-   "t0": 120.408,
-   "t1": 121.974,
+   "t0": 111.864,
+   "t1": 113.395,
    "text": "Os produtos ficam organizados",
    "match": 1.0,
    "heard": "Os produtos ficam organizados em olhos"
   },
   {
    "i": 63,
-   "t0": 121.994,
-   "t1": 123.502,
+   "t0": 113.415,
+   "t1": 114.945,
    "text": "em óleos lubrificantes,",
    "match": 0.67,
    "heard": "organizados em olhos lubrificantes, filtros"
   },
   {
    "i": 64,
-   "t0": 123.522,
-   "t1": 124.925,
+   "t0": 114.965,
+   "t1": 116.676,
    "text": "filtros automotivos e óleo",
    "match": 1.0,
    "heard": "filtros automotivos e óleo de câmbio"
   },
   {
    "i": 65,
-   "t0": 124.945,
-   "t1": 126.299,
+   "t0": 116.696,
+   "t1": 118.15,
    "text": "de câmbio automático.",
    "match": 1.0,
-   "heard": "e óleo de câmbio automático."
+   "heard": "óleo de câmbio automático. Em cada"
   },
   {
    "i": 66,
-   "t0": 126.797,
-   "t1": 127.83,
+   "t0": 118.174,
+   "t1": 119.115,
    "text": "Em cada lista,",
    "match": 1.0,
    "heard": "Em cada lista, o botão"
   },
   {
    "i": 67,
-   "t0": 127.85,
-   "t1": 128.965,
+   "t0": 119.135,
+   "t1": 120.51,
    "text": "o botão Filtros refina",
-   "match": 0.75,
-   "heard": "o botão filtros refinos resultados"
+   "match": 1.0,
+   "heard": "o botão filtros refina os resultados"
   },
   {
    "i": 68,
-   "t0": 128.985,
-   "t1": 130.377,
+   "t0": 120.53,
+   "t1": 122.024,
    "text": "os resultados por tipo,",
-   "match": 0.75,
-   "heard": "refinos resultados por tipo,"
+   "match": 1.0,
+   "heard": "refina os resultados por tipo,"
   },
   {
    "i": 69,
-   "t0": 130.397,
-   "t1": 131.245,
+   "t0": 122.044,
+   "t1": 122.902,
    "text": "segmento,",
    "match": 1.0,
-   "heard": "segmento, montador"
+   "heard": "segmento, montadora"
   },
   {
    "i": 70,
-   "t0": 131.265,
-   "t1": 133.116,
+   "t0": 122.922,
+   "t1": 125.121,
    "text": "montadora e outros critérios.",
-   "match": 0.75,
-   "heard": "montador e outros critérios."
+   "match": 1.0,
+   "heard": "montadora e outros critérios."
   },
   {
    "i": 71,
-   "t0": 134.776,
-   "t1": 136.18,
+   "t0": 126.505,
+   "t1": 127.783,
    "text": "Na página do produto,",
    "match": 1.0,
-   "heard": "Na página do produto, você"
+   "heard": "Na página do produto, você vê"
   },
   {
    "i": 72,
-   "t0": 136.2,
-   "t1": 137.291,
+   "t0": 127.803,
+   "t1": 128.744,
    "text": "você vê a marca,",
    "match": 1.0,
    "heard": "você vê a marca, a"
   },
   {
    "i": 73,
-   "t0": 137.311,
-   "t1": 139.004,
+   "t0": 128.764,
+   "t1": 130.607,
    "text": "a categoria e as especificações",
    "match": 1.0,
-   "heard": "a categoria e as especificações técnicas,"
+   "heard": "marca, a categoria e as especificações técnicas"
   },
   {
    "i": 74,
-   "t0": 139.024,
-   "t1": 139.779,
+   "t0": 130.627,
+   "t1": 131.376,
    "text": "técnicas,",
    "match": 1.0,
-   "heard": "técnicas, como"
+   "heard": "técnicas como"
   },
   {
    "i": 75,
-   "t0": 139.799,
-   "t1": 141.053,
+   "t0": 131.396,
+   "t1": 132.578,
    "text": "como viscosidade,",
    "match": 1.0,
    "heard": "como viscosidade,"
   },
   {
    "i": 76,
-   "t0": 141.073,
-   "t1": 142.796,
+   "t0": 132.598,
+   "t1": 134.317,
    "text": "classificação e volume.",
    "match": 1.0,
-   "heard": "classificação e volume."
+   "heard": "classificação e volume. Os preços"
   },
   {
    "i": 77,
-   "t0": 143.291,
-   "t1": 145.1,
+   "t0": 134.342,
+   "t1": 136.028,
    "text": "Os preços são sob consulta:",
    "match": 1.0,
-   "heard": "Os preços são sob consulta, toque"
+   "heard": "Os preços são sob consulta. Toque"
   },
   {
    "i": 78,
-   "t0": 145.12,
-   "t1": 147.202,
+   "t0": 136.048,
+   "t1": 137.879,
    "text": "toque em Consultar pelo WhatsApp,",
    "match": 1.0,
-   "heard": "toque em consultar pelo WhatsApp e a"
+   "heard": "Toque em consultar pelo WhatsApp e a"
   },
   {
    "i": 79,
-   "t0": 147.284,
-   "t1": 148.445,
+   "t0": 137.899,
+   "t1": 138.997,
    "text": "e a conversa já abre",
    "match": 1.0,
-   "heard": "e a conversa já abre com o"
+   "heard": "e a conversa já abre com o nome"
   },
   {
    "i": 80,
-   "t0": 148.465,
-   "t1": 149.672,
+   "t0": 139.017,
+   "t1": 140.115,
    "text": "com o nome do produto,",
    "match": 1.0,
    "heard": "abre com o nome do produto para a"
   },
   {
    "i": 81,
-   "t0": 149.692,
-   "t1": 151.095,
+   "t0": 140.135,
+   "t1": 141.521,
    "text": "pra equipe da CELUB informar",
    "match": 0.6,
-   "heard": "para a equipe da Celube informar o valor"
+   "heard": "para a equipe da celube informar o valor"
   },
   {
    "i": 82,
-   "t0": 151.115,
-   "t1": 152.897,
+   "t0": 141.541,
+   "t1": 143.392,
    "text": "o valor e a disponibilidade.",
    "match": 1.0,
    "heard": "informar o valor e a disponibilidade."
   },
   {
    "i": 83,
-   "t0": 154.547,
-   "t1": 155.569,
+   "t0": 144.773,
+   "t1": 145.822,
    "text": "Gostou de um produto",
    "match": 1.0,
-   "heard": "Gostou de um produto e quer"
+   "heard": "Gostou de um produto e quer ver"
   },
   {
    "i": 84,
-   "t0": 155.589,
-   "t1": 156.942,
+   "t0": 145.842,
+   "t1": 147.092,
    "text": "e quer ver depois?",
    "match": 1.0,
-   "heard": "produto e quer ver depois?"
+   "heard": "produto e quer ver depois? Toque"
   },
   {
    "i": 85,
-   "t0": 157.436,
-   "t1": 159.252,
-   "text": "Toque no coração para salvar.",
+   "t0": 147.128,
+   "t1": 149.147,
+   "text": "Toque no coração para salvar!",
    "match": 1.0,
-   "heard": "Toque no coração para salvar."
+   "heard": "Toque no coração para salvar. Ele fica"
   },
   {
    "i": 86,
-   "t0": 159.751,
-   "t1": 161.641,
+   "t0": 149.184,
+   "t1": 150.978,
    "text": "Ele fica guardado neste aparelho,",
    "match": 1.0,
-   "heard": "Ele fica guardado neste aparelho, em meus"
+   "heard": "Ele fica guardado neste aparelho em meus"
   },
   {
    "i": 87,
-   "t0": 161.661,
-   "t1": 162.991,
+   "t0": 150.998,
+   "t1": 152.524,
    "text": "em Meus Favoritos.",
    "match": 1.0,
    "heard": "em meus favoritos."
   },
   {
    "i": 88,
-   "t0": 164.644,
-   "t1": 165.863,
+   "t0": 153.897,
+   "t1": 155.115,
    "text": "Pra montar um pedido,",
    "match": 0.75,
    "heard": "Para montar um pedido, toque"
   },
   {
    "i": 89,
-   "t0": 165.883,
-   "t1": 167.653,
+   "t0": 155.135,
+   "t1": 157.033,
    "text": "toque em Adicionar ao carrinho.",
    "match": 1.0,
-   "heard": "toque em adicionar ao carrinho."
+   "heard": "toque em adicionar ao carrinho. No"
   },
   {
    "i": 90,
-   "t0": 168.148,
-   "t1": 169.03,
+   "t0": 157.07,
+   "t1": 157.903,
    "text": "No carrinho,",
    "match": 1.0,
    "heard": "No carrinho, você"
   },
   {
    "i": 91,
-   "t0": 169.05,
-   "t1": 170.628,
+   "t0": 157.924,
+   "t1": 159.634,
    "text": "você ajusta a quantidade e pode",
    "match": 1.0,
    "heard": "você ajusta a quantidade e pode informar"
   },
   {
    "i": 92,
-   "t0": 170.648,
-   "t1": 172.375,
+   "t0": 159.654,
+   "t1": 161.497,
    "text": "informar um código de desconto,",
    "match": 1.0,
-   "heard": "e pode informar um código de desconto, se tiver."
+   "heard": "pode informar um código de desconto, se tiver."
   },
   {
    "i": 93,
-   "t0": 172.395,
-   "t1": 173.147,
+   "t0": 161.517,
+   "t1": 162.238,
    "text": "se tiver.",
    "match": 1.0,
-   "heard": "se tiver."
+   "heard": "se tiver. Depois,"
   },
   {
    "i": 94,
-   "t0": 173.645,
-   "t1": 175.871,
+   "t0": 162.262,
+   "t1": 164.357,
    "text": "Depois, toque em Finalizar compra,",
    "match": 1.0,
    "heard": "Depois, toque em finalizar compra, preencha"
   },
   {
    "i": 95,
-   "t0": 175.891,
-   "t1": 177.665,
+   "t0": 164.377,
+   "t1": 166.316,
    "text": "preencha seu nome e telefone,",
    "match": 1.0,
-   "heard": "preencha seu nome e telefone, e o"
+   "heard": "preencha seu nome e telefone e o"
   },
   {
    "i": 96,
-   "t0": 177.685,
-   "t1": 179.563,
+   "t0": 166.336,
+   "t1": 168.119,
    "text": "e o pedido é enviado pelo WhatsApp",
    "match": 1.0,
-   "heard": "e o pedido é enviado pelo WhatsApp com a"
+   "heard": "e o pedido é enviado pelo WhatsApp com a lista"
   },
   {
    "i": 97,
-   "t0": 179.583,
-   "t1": 181.11,
+   "t0": 168.139,
+   "t1": 169.593,
    "text": "com a lista de produtos.",
    "match": 1.0,
-   "heard": "com a lista de produtos. A"
+   "heard": "com a lista de produtos. A equipe"
   },
   {
    "i": 98,
-   "t0": 181.608,
-   "t1": 183.058,
+   "t0": 169.618,
+   "t1": 171.064,
    "text": "A equipe da CELUB confirma",
-   "match": 0.6,
-   "heard": "equipe da Celube confirma com você"
+   "match": 0.8,
+   "heard": "A equipe da celube confirma com você"
   },
   {
    "i": 99,
-   "t0": 183.078,
-   "t1": 184.285,
+   "t0": 171.084,
+   "t1": 172.278,
    "text": "com você os valores,",
    "match": 1.0,
    "heard": "confirma com você os valores, a"
   },
   {
    "i": 100,
-   "t0": 184.305,
-   "t1": 185.292,
+   "t0": 172.298,
+   "t1": 173.552,
    "text": "a disponibilidade e",
    "match": 1.0,
    "heard": "a disponibilidade e a forma"
   },
   {
    "i": 101,
-   "t0": 185.312,
-   "t1": 186.723,
+   "t0": 173.572,
+   "t1": 175.026,
    "text": "a forma de pagamento.",
    "match": 1.0,
    "heard": "e a forma de pagamento."
   },
   {
    "i": 102,
-   "t0": 188.374,
-   "t1": 189.843,
+   "t0": 176.412,
+   "t1": 177.974,
    "text": "Hora da troca de óleo?",
    "match": 1.0,
-   "heard": "Hora da troca de óleo?"
+   "heard": "Hora da troca de óleo, use"
   },
   {
    "i": 103,
-   "t0": 190.338,
-   "t1": 192.073,
+   "t0": 178.011,
+   "t1": 180.258,
    "text": "Use o Agendamento online.",
-   "match": 1.0,
-   "heard": "Use o agendamento online."
+   "match": 0.75,
+   "heard": "use o Agendamentale Online. Informe"
   },
   {
    "i": 104,
-   "t0": 192.572,
-   "t1": 194.485,
+   "t0": 180.283,
+   "t1": 182.258,
    "text": "Informe seu nome e WhatsApp,",
    "match": 1.0,
-   "heard": "Informe seu nome e o WhatsApp, e"
+   "heard": "Informe seu nome e o WhatsApp e"
   },
   {
    "i": 105,
-   "t0": 194.505,
-   "t1": 196.159,
+   "t0": 182.278,
+   "t1": 184.008,
    "text": "e escolha a data e o horário.",
    "match": 0.71,
-   "heard": "e escolha data e horário."
+   "heard": "e escolha data e horário. Os"
   },
   {
    "i": 106,
-   "t0": 196.658,
-   "t1": 197.61,
+   "t0": 184.033,
+   "t1": 185.01,
    "text": "Os horários seguem o",
    "match": 1.0,
-   "heard": "Os horários seguem o"
+   "heard": "Os horários seguem o funcionamento"
   },
   {
    "i": 107,
-   "t0": 197.63,
-   "t1": 198.929,
+   "t0": 185.03,
+   "t1": 186.272,
    "text": "funcionamento da loja:",
    "match": 1.0,
    "heard": "seguem o funcionamento da loja, de segunda"
   },
   {
    "i": 108,
-   "t0": 198.949,
-   "t1": 200.064,
+   "t0": 186.292,
+   "t1": 187.498,
    "text": "de segunda a sexta,",
    "match": 1.0,
-   "heard": "de segunda a sexta, das"
+   "heard": "loja, de segunda a sexta, das"
   },
   {
    "i": 109,
-   "t0": 200.084,
-   "t1": 202.182,
+   "t0": 187.518,
+   "t1": 189.626,
    "text": "das oito às dezoito, e sábado,",
-   "match": 0.67,
-   "heard": "sexta, das oitos dezoito, e sábado, das"
+   "match": 1.0,
+   "heard": "sexta, das oito às dezoito e sábado, das"
   },
   {
    "i": 110,
-   "t0": 202.202,
-   "t1": 203.659,
+   "t0": 189.646,
+   "t1": 191.088,
    "text": "das oito ao meio-dia.",
    "match": 1.0,
    "heard": "das oito ao meio dia."
   },
   {
    "i": 111,
-   "t0": 205.312,
-   "t1": 207.376,
+   "t0": 192.473,
+   "t1": 194.364,
    "text": "Em seguida, informe o modelo,",
    "match": 1.0,
    "heard": "Em seguida, informe o modelo, o ano"
   },
   {
    "i": 112,
-   "t0": 207.396,
-   "t1": 209.065,
+   "t0": 194.384,
+   "t1": 195.986,
    "text": "o ano e a placa do veículo,",
    "match": 1.0,
-   "heard": "o ano e a placa do veículo, escolhe"
+   "heard": "o ano e a placa do veículo. Escolha"
   },
   {
    "i": 113,
-   "t0": 209.085,
-   "t1": 211.16,
+   "t0": 196.006,
+   "t1": 197.993,
    "text": "escolha o serviço e, se quiser,",
-   "match": 0.83,
-   "heard": "escolhe o serviço e, se quiser, já"
+   "match": 1.0,
+   "heard": "Escolha o serviço e, se quiser, já"
   },
   {
    "i": 114,
-   "t0": 211.18,
-   "t1": 213.112,
+   "t0": 198.013,
+   "t1": 200.224,
    "text": "já selecione o óleo e o filtro.",
    "match": 1.0,
-   "heard": "já selecione o óleo e o filtro."
+   "heard": "já selecione o óleo e o filtro. Ao tocar"
   },
   {
    "i": 115,
-   "t0": 213.607,
-   "t1": 215.694,
+   "t0": 200.261,
+   "t1": 202.188,
    "text": "Ao tocar em Agendar pelo WhatsApp,",
    "match": 1.0,
-   "heard": "Ao tocar em agendar pelo WhatsApp, a"
+   "heard": "Ao tocar em Agendar pelo WhatsApp, a mensagem"
   },
   {
    "i": 116,
-   "t0": 215.714,
-   "t1": 217.059,
+   "t0": 202.208,
+   "t1": 203.558,
    "text": "a mensagem chega à CELUB",
    "match": 0.8,
-   "heard": "a mensagem chega a Celube com"
+   "heard": "a mensagem chega a celube com"
   },
   {
    "i": 117,
-   "t0": 217.079,
-   "t1": 218.691,
+   "t0": 203.578,
+   "t1": 205.193,
    "text": "com todas as informações,",
    "match": 1.0,
-   "heard": "Celube com todas as informações, e a"
+   "heard": "celube com todas as informações e a equipe"
   },
   {
    "i": 118,
-   "t0": 218.711,
-   "t1": 219.664,
+   "t0": 205.213,
+   "t1": 206.178,
    "text": "e a equipe confirma",
    "match": 1.0,
-   "heard": "e a equipe confirma a"
+   "heard": "e a equipe confirma"
   },
   {
    "i": 119,
-   "t0": 219.684,
-   "t1": 220.991,
+   "t0": 206.198,
+   "t1": 207.472,
    "text": "a disponibilidade.",
-   "match": 1.0,
-   "heard": "confirma a disponibilidade."
+   "match": 0.5,
+   "heard": "confirma disponibilidade."
   },
   {
    "i": 120,
-   "t0": 222.658,
-   "t1": 225.227,
+   "t0": 208.844,
+   "t1": 211.404,
    "text": "Se preferir, crie sua conta CELUB.",
    "match": 0.83,
-   "heard": "Se preferir, crie sua conta a Celube."
+   "heard": "Se preferir, crie sua conta celube. Com"
   },
   {
    "i": 121,
-   "t0": 225.722,
-   "t1": 226.408,
+   "t0": 211.44,
+   "t1": 212.105,
    "text": "Com ela,",
    "match": 1.0,
    "heard": "Com ela, seus"
   },
   {
    "i": 122,
-   "t0": 226.428,
-   "t1": 228.514,
+   "t0": 212.125,
+   "t1": 214.377,
    "text": "seus dados são preenchidos automaticamente",
    "match": 1.0,
    "heard": "seus dados são preenchidos automaticamente no"
   },
   {
    "i": 123,
-   "t0": 228.534,
-   "t1": 229.579,
+   "t0": 214.397,
+   "t1": 215.302,
    "text": "no agendamento,",
    "match": 1.0,
-   "heard": "no agendamento, e você"
+   "heard": "no agendamento e você"
   },
   {
    "i": 124,
-   "t0": 229.599,
-   "t1": 231.404,
+   "t0": 215.322,
+   "t1": 217.041,
    "text": "e você guarda o seu histórico.",
    "match": 1.0,
-   "heard": "e você guarda o seu histórico."
+   "heard": "e você guarda o seu histórico. Mas"
   },
   {
    "i": 125,
-   "t0": 231.902,
-   "t1": 232.97,
+   "t0": 217.077,
+   "t1": 218.103,
    "text": "Mas atenção:",
    "match": 1.0,
    "heard": "Mas atenção, dá para"
   },
   {
    "i": 126,
-   "t0": 232.99,
-   "t1": 235.015,
+   "t0": 218.123,
+   "t1": 220.13,
    "text": "dá pra agendar também sem conta.",
    "match": 0.83,
    "heard": "dá para agendar também sem conta."
   },
   {
    "i": 127,
-   "t0": 236.668,
-   "t1": 237.586,
+   "t0": 221.52,
+   "t1": 222.654,
    "text": "Precisa da segunda",
    "match": 1.0,
    "heard": "Precisa da segunda via de"
   },
   {
    "i": 128,
-   "t0": 237.606,
-   "t1": 238.774,
+   "t0": 222.674,
+   "t1": 223.839,
    "text": "via de um boleto?",
    "match": 1.0,
-   "heard": "segunda via de um boleto? Em"
+   "heard": "segunda via de um boleto? Em Meus"
   },
   {
    "i": 129,
-   "t0": 239.269,
-   "t1": 240.36,
+   "t0": 223.876,
+   "t1": 225.01,
    "text": "Em Meus Boletos,",
-   "match": 0.67,
-   "heard": "meus boletos, você"
+   "match": 1.0,
+   "heard": "Em Meus Boletos, você"
   },
   {
    "i": 130,
-   "t0": 240.38,
-   "t1": 241.645,
+   "t0": 225.03,
+   "t1": 226.14,
    "text": "você solicita direto",
    "match": 1.0,
    "heard": "você solicita direto pelo"
   },
   {
    "i": 131,
-   "t0": 241.665,
-   "t1": 242.856,
+   "t0": 226.16,
+   "t1": 227.217,
    "text": "pelo WhatsApp.",
    "match": 1.0,
-   "heard": "direto pelo WhatsApp."
+   "heard": "direto pelo WhatsApp. E, nas"
   },
   {
    "i": 132,
-   "t0": 243.354,
-   "t1": 244.654,
+   "t0": 227.242,
+   "t1": 228.46,
    "text": "E nas Perguntas frequentes",
    "match": 1.0,
-   "heard": "E nas perguntas frequentes em"
+   "heard": "E, nas perguntas frequentes e em"
   },
   {
    "i": 133,
-   "t0": 244.674,
-   "t1": 245.638,
+   "t0": 228.48,
+   "t1": 229.397,
    "text": "e em Contato,",
-   "match": 0.67,
-   "heard": "frequentes em contato, você"
+   "match": 1.0,
+   "heard": "frequentes e em contato, você encontra"
   },
   {
    "i": 134,
-   "t0": 245.658,
-   "t1": 247.605,
+   "t0": 229.417,
+   "t1": 231.2,
    "text": "você encontra respostas rápidas,",
    "match": 1.0,
    "heard": "você encontra respostas rápidas, o endereço"
   },
   {
    "i": 135,
-   "t0": 247.625,
-   "t1": 248.774,
+   "t0": 231.22,
+   "t1": 232.534,
    "text": "o endereço da loja e o",
    "match": 1.0,
    "heard": "o endereço da loja e o horário"
   },
   {
    "i": 136,
-   "t0": 248.794,
-   "t1": 250.136,
+   "t0": 232.554,
+   "t1": 233.996,
    "text": "horário de atendimento.",
    "match": 1.0,
-   "heard": "loja e o horário de atendimento."
+   "heard": "e o horário de atendimento."
   },
   {
    "i": 137,
-   "t0": 251.782,
-   "t1": 253.116,
-   "text": "Agora é com você:",
+   "t0": 235.373,
+   "t1": 236.79,
+   "text": "Agora é com você!",
    "match": 0.75,
    "heard": "Agora, com você, acesse"
   },
   {
    "i": 138,
-   "t0": 253.136,
-   "t1": 255.894,
-   "text": "acesse celublubrificantes.com.br,",
-   "match": 0.75,
-   "heard": "acesse selublubrificantes .com .br, encontre"
+   "t0": 236.815,
+   "t1": 239.824,
+   "text": "Acesse celublubrificantes.com.br,",
+   "match": 1.0,
+   "heard": "acesse celublubrificantes .com .br e encontre"
   },
   {
    "i": 139,
-   "t0": 255.914,
-   "t1": 257.607,
+   "t0": 239.844,
+   "t1": 241.578,
    "text": "encontre o produto certo e marque",
    "match": 1.0,
-   "heard": "encontre o produto certo e marque já a"
+   "heard": "e encontre o produto certo e marque já"
   },
   {
    "i": 140,
-   "t0": 257.627,
-   "t1": 259.536,
+   "t0": 241.598,
+   "t1": 243.569,
    "text": "já a sua próxima troca de óleo.",
-   "match": 1.0,
-   "heard": "marque já a sua próxima troca de óleo."
+   "match": 0.86,
+   "heard": "marque já sua próxima troca de óleo."
   },
   {
    "i": 141,
-   "t0": 260.031,
-   "t1": 261.65,
+   "t0": 243.593,
+   "t1": 245.148,
    "text": "CELUB Lubrificantes:",
    "match": 0.0,
-   "heard": "Selublubrificantes, potência"
+   "heard": "Celublubrificantes, potência"
   },
   {
    "i": 142,
-   "t0": 261.674,
-   "t1": 263.803,
-   "text": "potência e proteção pro seu motor.",
+   "t0": 245.168,
+   "t1": 247.427,
+   "text": "potência e proteção pro seu motor!",
    "match": 0.83,
    "heard": "potência e proteção para o seu motor."
   }
