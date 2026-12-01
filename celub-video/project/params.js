@@ -17,7 +17,7 @@ const params = {
   },
 
   // Sincronia narração ↔ tela (segundos)
-  sync: { lead: 0.45, tail: 0.6, anticipate: -0.22 },
+  sync: { lead: 0.45, tail: 0.85, anticipate: -0.22 },
   intro: { voiceDelay: 1.6, minDur: 6.2 },
   outro: { hold: 2.6 },
 

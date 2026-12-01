@@ -1,0 +1,178 @@
+{
+ "s01": {
+  "wer_medium": 0.083,
+  "transcript_medium": "Se você é cliente da Celub Lubrificantes, este vídeo é para você.",
+  "dur": 4.37,
+  "peak_db": -7.7,
+  "rms_db": -23.6,
+  "longest_internal_silence_s": 0.2,
+  "lead_s": 0.1,
+  "tail_s": 0.32,
+  "clipped_samples": 0
+ },
+ "s02": {
+  "wer_medium": 0.091,
+  "transcript_medium": "Em poucos minutos, vou te mostrar como usar o site da Celube pelo celular, encontrar o óleo e o filtro certos para o seu veículo, montar seu pedido e agendar sua troca de óleo.",
+  "dur": 9.74,
+  "peak_db": -7.5,
+  "rms_db": -23.0,
+  "longest_internal_silence_s": 0.28,
+  "lead_s": 0.1,
+  "tail_s": 0.34,
+  "clipped_samples": 0
+ },
+ "s03": {
+  "wer_medium": 0.0,
+  "transcript_medium": "No topo do site, você tem o atendimento rápido pelo WhatsApp, a busca e o carrinho. Tocando no menu, aparecem todas as áreas. Produtos, serviços, agendamento, sua conta, favoritos e boletos.",
+  "dur": 13.08,
+  "peak_db": -7.8,
+  "rms_db": -23.4,
+  "longest_internal_silence_s": 0.36,
+  "lead_s": 0.1,
+  "tail_s": 0.34,
+  "clipped_samples": 0
+ },
+ "s04": {
+  "wer_medium": 0.068,
+  "transcript_medium": "Já sabe o que procura? Digite na busca o código do filtro, a viscosidade do óleo, a marca ou até o modelo do carro. Por exemplo, PSL 55. Enquanto você digita, o site já sugere os produtos. É só tocar no resultado.",
+  "dur": 15.65,
+  "peak_db": -6.7,
+  "rms_db": -23.0,
+  "longest_internal_silence_s": 0.44,
+  "lead_s": 0.1,
+  "tail_s": 0.32,
+  "clipped_samples": 0
+ },
+ "s05": {
+  "wer_medium": 0.06,
+  "transcript_medium": "Agora, o recurso mais útil para quem não sabe qual produto comprar, encontra o produto certo. Na aba Serviços por Veículo, escolha a montadora. No nosso exemplo, Volkswagen. Depois, o modelo Go. Em seguida, o motor. E, por último, o ano do veículo. Agora, é só tocar em Ver Soluções.",
+  "dur": 20.81,
+  "peak_db": -6.1,
+  "rms_db": -23.3,
+  "longest_internal_silence_s": 0.52,
+  "lead_s": 0.1,
+  "tail_s": 0.34,
+  "clipped_samples": 0
+ },
+ "s06": {
+  "wer_medium": 0.077,
+  "transcript_medium": "Pronto! O site mostra os filtros indicados nos catálogos de aplicação TechFeel e Vega para esse veículo, e, logo abaixo, os óleos para o motor. Daqui, você já pode consultar pelo WhatsApp ou agendar a troca. E, como o próprio site recomenda, confirma a especificação do óleo com a equipe da Celube.",
+  "dur": 18.26,
+  "peak_db": -6.8,
+  "rms_db": -23.4,
+  "longest_internal_silence_s": 0.42,
+  "lead_s": 0.12,
+  "tail_s": 0.36,
+  "clipped_samples": 0
+ },
+ "s07": {
+  "wer_medium": 0.093,
+  "transcript_medium": "Se você já sabe especificação, use a segunda aba, óleo por especificação. Escolha a aplicação, a viscosidade e a base do óleo. Por exemplo, motor 5W30 sintético. Toque em ver produtos e aparecem os óleos que atendem a essa combinação.",
+  "dur": 17.18,
+  "peak_db": -7.0,
+  "rms_db": -23.1,
+  "longest_internal_silence_s": 0.4,
+  "lead_s": 0.1,
+  "tail_s": 0.32,
+  "clipped_samples": 0
+ },
+ "s08": {
+  "wer_medium": 0.0,
+  "transcript_medium": "Prefere navegar pelo catálogo? Os produtos ficam organizados em óleos lubrificantes, filtros automotivos e óleo de câmbio automático. Em cada lista, o botão filtros refina os resultados por tipo, segmento, montadora e outros critérios.",
+  "dur": 15.36,
+  "peak_db": -7.5,
+  "rms_db": -23.0,
+  "longest_internal_silence_s": 0.46,
+  "lead_s": 0.1,
+  "tail_s": 0.32,
+  "clipped_samples": 0
+ },
+ "s09": {
+  "wer_medium": 0.061,
+  "transcript_medium": "Na página do produto, você vê a marca, a categoria e as especificações técnicas como viscosidade, classificação e volume. Os preços são sob consulta. Toque em consultar pelo WhatsApp e a conversa já abre com o nome do produto para a equipe da Celube informar o valor e a disponibilidade.",
+  "dur": 16.97,
+  "peak_db": -6.9,
+  "rms_db": -23.2,
+  "longest_internal_silence_s": 0.38,
+  "lead_s": 0.1,
+  "tail_s": 0.36,
+  "clipped_samples": 0
+ },
+ "s10": {
+  "wer_medium": 0.0,
+  "transcript_medium": "Gostou de um produto e quer ver depois? Toque no coração para salvar. Ele fica guardado neste aparelho em Meus Favoritos.",
+  "dur": 7.82,
+  "peak_db": -6.8,
+  "rms_db": -22.8,
+  "longest_internal_silence_s": 0.4,
+  "lead_s": 0.1,
+  "tail_s": 0.32,
+  "clipped_samples": 0
+ },
+ "s11": {
+  "wer_medium": 0.016,
+  "transcript_medium": "Para montar um pedido, toque em Adicionar ao Carrinho. No Carrinho, você ajusta a quantidade e pode informar um código de desconto, se tiver. Depois, toque em Finalizar compra, preencha seu nome e telefone e o pedido é enviado pelo WhatsApp com a lista de produtos. A equipe da Celub confirma com você os valores, a disponibilidade e a forma de pagamento.",
+  "dur": 21.22,
+  "peak_db": -7.3,
+  "rms_db": -23.2,
+  "longest_internal_silence_s": 0.4,
+  "lead_s": 0.1,
+  "tail_s": 0.44,
+  "clipped_samples": 0
+ },
+ "s12": {
+  "wer_medium": 0.047,
+  "transcript_medium": "Hora da troca de óleo? Use o Agendamento online. Informe seu nome e WhatsApp e escolha data e horário. Os horários seguem o funcionamento da loja, de segunda a sexta, das oito às dezoito e sábado, das oito ao meio dia.",
+  "dur": 14.76,
+  "peak_db": -6.0,
+  "rms_db": -22.1,
+  "longest_internal_silence_s": 0.38,
+  "lead_s": 0.1,
+  "tail_s": 0.34,
+  "clipped_samples": 0
+ },
+ "s13": {
+  "wer_medium": 0.022,
+  "transcript_medium": "Em seguida, informe o modelo, o ano e a placa do veículo. Escolha o serviço e, se quiser, já selecione o óleo e o filtro. Ao tocar em Agendar pelo WhatsApp, a mensagem chega a Selub com todas as informações e a equipe confirma a disponibilidade.",
+  "dur": 15.07,
+  "peak_db": -6.3,
+  "rms_db": -23.1,
+  "longest_internal_silence_s": 0.54,
+  "lead_s": 0.1,
+  "tail_s": 0.34,
+  "clipped_samples": 0
+ },
+ "s14": {
+  "wer_medium": 0.069,
+  "transcript_medium": "Se preferir, crie sua conta Selub. Com ela, seus dados são preenchidos automaticamente no agendamento, e você guarda o seu histórico. Mas atenção, dá para agendar também sem conta.",
+  "dur": 11.38,
+  "peak_db": -6.8,
+  "rms_db": -23.2,
+  "longest_internal_silence_s": 0.5,
+  "lead_s": 0.1,
+  "tail_s": 0.34,
+  "clipped_samples": 0
+ },
+ "s15": {
+  "wer_medium": 0.0,
+  "transcript_medium": "Precisa da segunda via de um boleto? Em Meus Boletos, você solicita direto pelo WhatsApp. E nas perguntas frequentes e em contato, você encontra respostas rápidas, o endereço da loja e o horário de atendimento.",
+  "dur": 12.55,
+  "peak_db": -8.2,
+  "rms_db": -22.6,
+  "longest_internal_silence_s": 0.48,
+  "lead_s": 0.1,
+  "tail_s": 0.46,
+  "clipped_samples": 0
+ },
+ "s16": {
+  "wer_medium": 0.194,
+  "transcript_medium": "Agora é com você. Acesse celublubrificantes.com.br, encontre o produto certo e marque já a sua próxima troca de óleo. Celublubrificantes, potência e proteção para o seu motor.",
+  "dur": 12.14,
+  "peak_db": -5.9,
+  "rms_db": -23.6,
+  "longest_internal_silence_s": 0.38,
+  "lead_s": 0.1,
+  "tail_s": 0.34,
+  "clipped_samples": 0
+ }
+}

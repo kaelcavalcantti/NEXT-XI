@@ -8,7 +8,8 @@ import json, os, re, shutil, subprocess, sys
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 VIDEO = f'{ROOT}/render/video_noaudio.mp4'
 AUDIO = f'{ROOT}/audio/mix.wav'
-OUT = f'{ROOT}/final/CELUB_Tutorial_Site_9x16.mp4'
+NAME = sys.argv[2] if len(sys.argv) > 2 else 'CELUB_Tutorial_Site_9x16'
+OUT = f'{ROOT}/final/{NAME}.mp4'
 CRF = sys.argv[1] if len(sys.argv) > 1 else '20'
 
 # 1ª passada: medição
@@ -23,5 +24,7 @@ subprocess.run(['ffmpeg', '-y', '-hide_banner', '-v', 'error', '-i', VIDEO, '-i'
                 '-r', '30', '-g', '60', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
                 '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart',
                 '-metadata', 'title=CELUB Lubrificantes — Guia do site para clientes', '-metadata', 'language=por', OUT], check=True)
-shutil.copy(f'{ROOT}/subtitles/celub-tutorial.srt', f'{ROOT}/final/CELUB_Tutorial_Site_9x16.srt')
+shutil.copy(f'{ROOT}/subtitles/celub-tutorial.srt', f'{ROOT}/final/{NAME}.srt')
+# narração isolada, com o mesmo ganho de loudness aplicado ao mix
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{ROOT}/audio/voice.wav', '-af', af, '-c:a', 'libmp3lame', '-b:a', '192k', f'{ROOT}/final/{NAME}_narracao.mp3'], check=True)
 print('ok:', OUT, f'{os.path.getsize(OUT) / 1e6:.1f} MB')

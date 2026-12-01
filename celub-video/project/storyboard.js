@@ -29,11 +29,11 @@ const DISPLAY = [
 const SCENES = [
   {
     id: 's01', kind: 'intro', chapter: null, title: 'Abertura',
-    say: 'Se você é cliente da CELUB Lubrificantes, este vídeo é pra você.',
+    say: 'Se você é cliente da CELUB Lubrificantes, este vídeo é pra você!',
   },
   {
     id: 's02', kind: 'phone', chapter: 'Bem-vindo', title: 'O site da CELUB no seu celular',
-    say: 'Em poucos minutos, vou te mostrar como usar o site da CELUB pelo celular: encontrar o óleo e o filtro certos pro seu veículo, montar seu pedido e agendar sua troca de óleo.',
+    say: 'Em poucos minutos, vou te mostrar como usar o site da CELUB pelo celular: encontrar o óleo e o filtro certos pro seu veículo, montar seu pedido e agendar sua troca de óleo!',
     steps: [
       { do: 'goto', url: '/' },
       { do: 'shot', hl: 'header.site' },
@@ -87,7 +87,7 @@ const SCENES = [
   },
   {
     id: 's06', kind: 'phone', chapter: 'Por veículo', title: 'Soluções para o seu veículo',
-    say: 'Pronto. O site mostra os filtros indicados nos catálogos de aplicação Tecfil e WEGA para esse veículo, e, logo abaixo, os óleos para o motor. Daqui, você já pode consultar pelo WhatsApp ou agendar a troca. E, como o próprio site recomenda, confirme a especificação do óleo com a equipe da CELUB.',
+    say: 'Pronto! O site mostra os filtros indicados nos catálogos de aplicação Tecfil e WEGA para esse veículo, e, logo abaixo, os óleos para o motor. Daqui, você já pode consultar pelo WhatsApp ou agendar a troca. E, como o próprio site recomenda, confirme a especificação do óleo com a equipe da CELUB.',
     steps: [
       { do: 'continue' },
       { do: 'shot', hl: 'main h1, h1', label: 'Resultado do Gol' },
@@ -147,7 +147,7 @@ const SCENES = [
   },
   {
     id: 's10', kind: 'phone', chapter: 'Favoritos', title: 'Salve para depois',
-    say: 'Gostou de um produto e quer ver depois? Toque no coração para salvar. Ele fica guardado neste aparelho, em Meus Favoritos.',
+    say: 'Gostou de um produto e quer ver depois? Toque no coração para salvar! Ele fica guardado neste aparelho, em Meus Favoritos.',
     steps: [
       { do: 'goto', url: '/categoria/oleos-lubrificantes' },
       { do: 'scroll', sel: '[aria-label^="Favoritar"] >> visible=true', offset: -260, dur: 1.4 },
@@ -241,7 +241,7 @@ const SCENES = [
   },
   {
     id: 's16', kind: 'outro', chapter: null, title: 'Encerramento',
-    say: 'Agora é com você: acesse celublubrificantes ponto com ponto br, encontre o produto certo e marque já a sua próxima troca de óleo. CELUB Lubrificantes: potência e proteção pro seu motor.',
+    say: 'Agora é com você! Acesse celublubrificantes ponto com ponto br, encontre o produto certo e marque já a sua próxima troca de óleo. CELUB Lubrificantes: potência e proteção pro seu motor!',
   },
 ];
 

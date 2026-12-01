@@ -9,9 +9,10 @@ import edge_tts
 sys.path.insert(0, os.path.dirname(__file__))
 from audio_check import levels, load, transcribe, wer  # noqa: E402
 
-VOICE = 'pt-BR-AntonioNeural'
-RATE = '+8%'
-PITCH = '+0Hz'
+# Voz atual: narradora (v2). A v1 (Antonio, +8%) está arquivada em narration/v1_antonio/
+VOICE = os.environ.get('TTS_VOICE', 'pt-BR-ThalitaMultilingualNeural')
+RATE = os.environ.get('TTS_RATE', '+4%')
+PITCH = os.environ.get('TTS_PITCH', '+0Hz')
 PROXY = os.environ.get('HTTPS_PROXY')
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 

@@ -148,7 +148,7 @@ for s in TL['scenes']:
 # ducking: música cai sob a voz (rampas suaves)
 k = int(0.35 * SR)
 smooth = np.convolve(active, np.ones(k) / k, mode='same')
-duck = 0.72 - 0.44 * np.clip(smooth * 1.2, 0, 1)      # 0.72 sem voz -> ~0.28 com voz
+duck = 0.72 - 0.49 * np.clip(smooth * 1.2, 0, 1)      # 0.72 sem voz -> ~0.23 com voz
 music *= duck[:, None]
 
 mix = music.copy()

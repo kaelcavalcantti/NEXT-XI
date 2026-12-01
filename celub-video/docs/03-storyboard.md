@@ -12,12 +12,12 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 0:00.0 → 0:06.9 (6.9 s) |
+| Tempo | 0:00.0 → 0:06.8 (6.8 s) |
 | Funcionalidade | Abertura + gancho |
 | Texto na tela | Logo animada + “GUIA DO SITE PARA CLIENTES” |
 | Motion graphics | chama sobe (ease-out-back) → “CELUB” revelado por máscara → “Lubrificantes” sobe → feixe de luz |
 | Efeitos sonoros | riser + impacto + brilho |
-| Narração | Se você é cliente da CELUB Lubrificantes, este vídeo é pra você. |
+| Narração | Se você é cliente da CELUB Lubrificantes, este vídeo é pra você! |
 
 ---
 
@@ -25,14 +25,14 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 0:06.9 → 0:18.3 (11.4 s) |
+| Tempo | 0:06.8 → 0:17.9 (11.0 s) |
 | Funcionalidade | Apresentação da plataforma · contexto para clientes CELUB |
 | Texto na tela | Capítulo “01 / BEM-VINDO” + título “O site da CELUB no seu celular” |
 | Captura real / ação | abre `/`<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “encontrar o óleo”<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “montar seu pedido”<br>quadro da interface |
 | Motion graphics / zoom | contorno animado · indicador de toque nos toques |
 | Transição de entrada | celular sobe com escala (0,95 s) |
 | Efeitos sonoros | whoosh · clique em cada toque · pop em cada rótulo |
-| Narração | Em poucos minutos, vou te mostrar como usar o site da CELUB pelo celular: encontrar o óleo e o filtro certos pro seu veículo, montar seu pedido e agendar sua troca de óleo. |
+| Narração | Em poucos minutos, vou te mostrar como usar o site da CELUB pelo celular: encontrar o óleo e o filtro certos pro seu veículo, montar seu pedido e agendar sua troca de óleo! |
 
 ---
 
@@ -40,7 +40,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 0:18.3 → 0:33.8 (15.5 s) |
+| Tempo | 0:17.9 → 0:32.2 (14.4 s) |
 | Funcionalidade | Navegação |
 | Texto na tela | Capítulo “02 / NAVEGAÇÃO” + título “Menu e atalhos” |
 | Captura real / ação | abre `/`<br>quadro da interface<br>quadro da interface ⟵ fala “a busca”<br>quadro da interface ⟵ fala “e o carrinho”<br>toque em `[aria-label="Abrir menu"]` ⟵ fala “Tocando no menu”<br>quadro da interface ⟵ fala “todas as áreas”<br>rolagem do menu ⟵ fala “sua conta”<br>quadro da interface |
@@ -55,7 +55,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 0:33.8 → 0:52.5 (18.7 s) |
+| Tempo | 0:32.2 → 0:49.2 (16.9 s) |
 | Funcionalidade | Funcionalidade: busca |
 | Texto na tela | Capítulo “03 / BUSCA” + título “Busca inteligente” |
 | Captura real / ação | abre `/`<br>toque em `#searchInput`<br>quadro da interface<br>digita “PSL55” ⟵ fala “Por exemplo”<br>quadro da interface ⟵ fala “já sugere”<br>toque em `#suggest a >> nth=0` ⟵ fala “tocar no resultado”<br>rolagem real quadro a quadro<br>quadro da interface |
@@ -70,7 +70,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 0:52.5 → 1:17.0 (24.5 s) |
+| Tempo | 0:49.2 → 1:11.3 (22.1 s) |
 | Funcionalidade | Funcionalidade: busca por veículo |
 | Texto na tela | Capítulo “04 / POR VEÍCULO” + título “Encontre o produto certo” |
 | Captura real / ação | abre `/`<br>rolagem real quadro a quadro<br>quadro da interface ⟵ fala “Encontre o produto certo”<br>seleciona em `#cbMt` (digita “Volks”) ⟵ fala “escolha a montadora”<br>seleciona em `#cbMd` (digita “Gol”) ⟵ fala “Depois, o modelo”<br>seleciona em `#cbMo` (digita “MSI”) ⟵ fala “o motor”<br>seleciona em `#cbAn` ⟵ fala “por último”<br>toque em `#btnVeic` ⟵ fala “tocar em Ver soluções” |
@@ -85,14 +85,14 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 1:17.0 → 1:38.1 (21.1 s) |
+| Tempo | 1:11.3 → 1:30.9 (19.6 s) |
 | Funcionalidade | Resultado + limitação (confirmar especificação) |
 | Texto na tela | Capítulo “04 / POR VEÍCULO” + título “Soluções para o seu veículo” |
 | Captura real / ação | continua a página da cena anterior<br>quadro da interface<br>quadro da interface ⟵ fala “catálogos de aplicação”<br>quadro da interface ⟵ fala “consultar pelo WhatsApp”<br>quadro da interface ⟵ fala “agendar a troca”<br>rolagem real quadro a quadro ⟵ fala “confirme a especificação”<br>quadro da interface |
 | Motion graphics / zoom | rótulo “Resultado do Gol”<br>contorno animado + zoom ×1.35 em `text=/indicados nos catálogos/`<br>rótulo “Consultar” + zoom volta<br>rótulo “Agendar” · indicador de toque nos toques |
 | Transição de entrada | continuidade (mesma página) |
 | Efeitos sonoros | clique em cada toque · pop em cada rótulo |
-| Narração | Pronto. O site mostra os filtros indicados nos catálogos de aplicação Tecfil e WEGA para esse veículo, e, logo abaixo, os óleos para o motor. Daqui, você já pode consultar pelo WhatsApp ou agendar a troca. E, como o próprio site recomenda, confirme a especificação do óleo com a equipe da CELUB. |
+| Narração | Pronto! O site mostra os filtros indicados nos catálogos de aplicação Tecfil e WEGA para esse veículo, e, logo abaixo, os óleos para o motor. Daqui, você já pode consultar pelo WhatsApp ou agendar a troca. E, como o próprio site recomenda, confirme a especificação do óleo com a equipe da CELUB. |
 
 ---
 
@@ -100,7 +100,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 1:38.1 → 1:57.4 (19.3 s) |
+| Tempo | 1:30.9 → 1:49.3 (18.5 s) |
 | Funcionalidade | Funcionalidade: óleo por especificação |
 | Texto na tela | Capítulo “05 / ESPECIFICAÇÃO” + título “Óleo por especificação” |
 | Captura real / ação | abre `/`<br>rolagem real quadro a quadro<br>toque em `button[data-tab=spec]`<br>quadro da interface<br>seleciona em `#cbTp` ⟵ fala “Por exemplo”<br>seleciona em `#cbVs`<br>seleciona em `#cbBs`<br>toque em `#btnSpec` ⟵ fala “Toque em Ver produtos”<br>quadro da interface ⟵ fala “aparecem os óleos”<br>rolagem real quadro a quadro<br>quadro da interface |
@@ -115,7 +115,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 1:57.4 → 2:14.2 (16.8 s) |
+| Tempo | 1:49.3 → 2:06.0 (16.7 s) |
 | Funcionalidade | Catálogo e filtros |
 | Texto na tela | Capítulo “06 / CATÁLOGO” + título “Categorias e filtros” |
 | Captura real / ação | abre `/categoria/filtros`<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “filtros automotivos”<br>quadro da interface<br>rolagem real quadro a quadro<br>toque em `button:has-text("Filtros") >> visible=true` ⟵ fala “o botão Filtros”<br>quadro da interface<br>toque em `aside.drawer.on label:has-text("Filtro de óleo")` ⟵ fala “segmento”<br>toque em `#fltApply` ⟵ fala “outros critérios”<br>quadro da interface |
@@ -130,7 +130,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 2:14.2 → 2:34.0 (19.8 s) |
+| Tempo | 2:06.0 → 2:24.3 (18.3 s) |
 | Funcionalidade | Página do produto (preço sob consulta) |
 | Texto na tela | Capítulo “07 / PRODUTO” + título “Página do produto” |
 | Captura real / ação | abre `/produto/petronas-selenia-perform-5w-30-api-sp`<br>rolagem real quadro a quadro<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “especificações técnicas”<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “Os preços”<br>quadro da interface<br>quadro da interface ⟵ fala “Consultar pelo WhatsApp” |
@@ -145,14 +145,14 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 2:34.0 → 2:44.1 (10.1 s) |
+| Tempo | 2:24.3 → 2:33.4 (9.1 s) |
 | Funcionalidade | Favoritos |
 | Texto na tela | Capítulo “08 / FAVORITOS” + título “Salve para depois” |
 | Captura real / ação | abre `/categoria/oleos-lubrificantes`<br>rolagem real quadro a quadro<br>toque em `[aria-label^="Favoritar"] >> visible=true` ⟵ fala “Toque no coração”<br>quadro da interface<br>abre `/favoritos` ⟵ fala “Meus Favoritos”<br>quadro da interface |
 | Motion graphics / zoom | zoom ×1.4 em `.card, .pcard, article >> visible=true`<br>rótulo “Salvo!”<br>zoom volta<br>rótulo “Meus Favoritos” · indicador de toque nos toques |
 | Transição de entrada | push de navegação (0,42 s) + troca animada do título |
 | Efeitos sonoros | whoosh · clique em cada toque · pop em cada rótulo |
-| Narração | Gostou de um produto e quer ver depois? Toque no coração para salvar. Ele fica guardado neste aparelho, em Meus Favoritos. |
+| Narração | Gostou de um produto e quer ver depois? Toque no coração para salvar! Ele fica guardado neste aparelho, em Meus Favoritos. |
 
 ---
 
@@ -160,7 +160,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 2:44.1 → 3:07.8 (23.7 s) |
+| Tempo | 2:33.4 → 2:55.9 (22.5 s) |
 | Funcionalidade | Fluxo de pedido (carrinho → WhatsApp) |
 | Texto na tela | Capítulo “09 / PEDIDO” + título “Carrinho e pedido” |
 | Captura real / ação | abre `/produto/petronas-selenia-perform-5w-30-api-sp`<br>quadro da interface<br>toque em `button:has-text("Adicionar ao carrinho") >> visible=true` ⟵ fala “Adicionar ao carrinho”<br>quadro da interface ⟵ fala “No carrinho”<br>toque em `#cart [aria-label="Aumentar quantidade"]` ⟵ fala “ajusta a quantidade”<br>quadro da interface ⟵ fala “código de desconto”<br>toque em `#goCheckout` ⟵ fala “Finalizar compra”<br>quadro da interface<br>toque em `input[name=nome]` ⟵ fala “preencha seu nome”<br>digita “Cliente Exemplo”<br>digita “(63) 90000-0000”<br>rolagem real quadro a quadro ⟵ fala “enviado pelo WhatsApp”<br>quadro da interface<br>quadro da interface ⟵ fala “A equipe da CELUB confirma” |
@@ -175,7 +175,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 3:07.8 → 3:24.8 (16.9 s) |
+| Tempo | 2:55.9 → 3:12.0 (16.1 s) |
 | Funcionalidade | Fluxo de agendamento (1/2) |
 | Texto na tela | Capítulo “10 / AGENDAMENTO” + título “Agende sua troca de óleo” |
 | Captura real / ação | abre `/agendamento`<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “Informe seu nome”<br>preenche “Cliente Exemplo”<br>preenche “(63) 90000-0000”<br>quadro da interface<br>preenche “2026-12-07” ⟵ fala “a data e o horário”<br>escolhe “09:00”<br>quadro da interface<br>quadro da interface ⟵ fala “Os horários seguem” |
@@ -190,7 +190,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 3:24.8 → 3:42.1 (17.3 s) |
+| Tempo | 3:12.0 → 3:28.3 (16.4 s) |
 | Funcionalidade | Fluxo de agendamento (2/2) |
 | Texto na tela | Capítulo “10 / AGENDAMENTO” + título “Veículo, serviço e produtos” |
 | Captura real / ação | continua a página da cena anterior<br>rolagem real quadro a quadro<br>digita “VW Gol 1.6”<br>preenche “2020” ⟵ fala “o ano”<br>preenche “ABC1D23”<br>escolhe “Troca de óleo do motor e filtros” ⟵ fala “escolha o serviço”<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “selecione o óleo”<br>toque em `input[placeholder="Digite para buscar o óleo"]`<br>digita “Selenia”<br>toque em `text=Petronas Selenia Perform 5W-30 API SP >> visible=true`<br>quadro da interface<br>rolagem real quadro a quadro ⟵ fala “Ao tocar”<br>quadro da interface |
@@ -205,7 +205,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 3:42.1 → 3:56.1 (14.0 s) |
+| Tempo | 3:28.3 → 3:41.0 (12.7 s) |
 | Funcionalidade | Conta (recurso opcional) |
 | Texto na tela | Capítulo “11 / SUA CONTA” + título “Conta CELUB” |
 | Captura real / ação | abre `/minha-conta`<br>quadro da interface<br>toque em `text=Criar uma conta` ⟵ fala “crie sua conta”<br>quadro da interface ⟵ fala “preenchidos automaticamente”<br>rolagem real quadro a quadro ⟵ fala “histórico”<br>quadro da interface |
@@ -220,7 +220,7 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 3:56.1 → 4:11.2 (15.1 s) |
+| Tempo | 3:41.0 → 3:54.9 (13.9 s) |
 | Funcionalidade | Suporte: boletos, FAQ, contato |
 | Texto na tela | Capítulo “12 / SUPORTE” + título “Boletos, dúvidas e contato” |
 | Captura real / ação | abre `/boletos`<br>quadro da interface<br>abre `/perguntas-frequentes` ⟵ fala “Perguntas frequentes”<br>toque em `button:has-text("Como saber qual óleo é indicado")`<br>quadro da interface<br>abre `/contato` ⟵ fala “em Contato”<br>rolagem real quadro a quadro ⟵ fala “o endereço”<br>quadro da interface |
@@ -235,10 +235,10 @@ Gerado de `project/storyboard.js` + `project/timeline.json`. Tempos absolutos no
 
 | Campo | Conteúdo |
 |---|---|
-| Tempo | 4:11.2 → 4:26.9 (15.7 s) |
+| Tempo | 3:54.9 → 4:10.1 (15.2 s) |
 | Funcionalidade | Conclusão + chamada para ação |
 | Texto na tela | Logo + site, WhatsApp, endereço, horário + slogan “Potência e proteção pro seu motor.” |
 | Motion graphics | celular sai (escala/fade) → logo revelada → informações em cascata → slogan sincronizado à fala |
 | Efeitos sonoros | whoosh + impacto + brilho |
-| Narração | Agora é com você: acesse celublubrificantes ponto com ponto br, encontre o produto certo e marque já a sua próxima troca de óleo. CELUB Lubrificantes: potência e proteção pro seu motor. |
+| Narração | Agora é com você! Acesse celublubrificantes ponto com ponto br, encontre o produto certo e marque já a sua próxima troca de óleo. CELUB Lubrificantes: potência e proteção pro seu motor! |
 
