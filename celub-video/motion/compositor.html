@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CELUB — compositor</title>
+<style>
+  @font-face { font-family: 'Saira'; font-weight: 500; src: url(../assets/fonts/saira-latin-500-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Saira'; font-weight: 600; src: url(../assets/fonts/saira-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Saira'; font-weight: 700; src: url(../assets/fonts/saira-latin-700-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Saira'; font-weight: 800; src: url(../assets/fonts/saira-latin-800-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Saira'; font-weight: 900; src: url(../assets/fonts/saira-latin-900-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 500; src: url(../assets/fonts/inter-latin-500-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 600; src: url(../assets/fonts/inter-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 700; src: url(../assets/fonts/inter-latin-700-normal.woff2) format('woff2'); }
+  html, body { margin: 0; background: #06123F; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../project/params.js"></script>
+<script src="lib/anim.js"></script>
+<script src="lib/background.js"></script>
+<script src="lib/brand.js"></script>
+<script src="lib/phone.js"></script>
+<script src="lib/overlays.js"></script>
+<script src="lib/text.js"></script>
+<script src="compositor.js"></script>
+</body>
+</html>

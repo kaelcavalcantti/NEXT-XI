@@ -1,0 +1,7 @@
+# gerados (recriáveis pelos scripts)
+captures/
+render/
+audio/*.wav
+project/node_modules/
+narration/samples/
+__pycache__/
