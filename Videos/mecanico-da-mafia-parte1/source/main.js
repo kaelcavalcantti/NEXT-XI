@@ -1,6 +1,12 @@
 import * as THREE from 'three';
 import { makeSky, clamp, sm, eo } from './lib.js';
 import { setAvenue, setWorkshop, setStreet, setGarage } from './sets.js';
+import { life, setGT } from './chars.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 const W = 1080, H = 1920;
 async function init() {
@@ -15,7 +21,7 @@ async function init() {
   const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   renderer.setPixelRatio(1); renderer.setSize(W, H);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-  renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.12;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.82;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   // environment from the painted sky
   const pm = new THREE.PMREMGenerator(renderer);
@@ -24,6 +30,29 @@ async function init() {
 
   const cam = new THREE.PerspectiveCamera(45, W / H, .05, 1500);
   const sets = { av: setAvenue(env, TL), ws: setWorkshop(env, TL), st: setStreet(env, TL), gr: setGarage(env, TL) };
+  // cinematic light rig per scene: warm rim from behind the subject + soft camera fill
+  for (const st of Object.values(sets)) {
+    const rim = new THREE.DirectionalLight(0xffa860, 4.0); st.scene.add(rim); st.scene.add(rim.target); st.rim = rim;
+    const fill = new THREE.PointLight(0xffc49a, 1.6, 6, 1.5); st.scene.add(fill); st.fill = fill;
+  }
+  const composer = new EffectComposer(renderer); composer.setPixelRatio(1); composer.setSize(W, H);
+  const rp = new RenderPass(sets.av.scene, cam); composer.addPass(rp);
+  const bokeh = new BokehPass(sets.av.scene, cam, { focus: 3, aperture: .001, maxblur: .008 }); composer.addPass(bokeh);
+  const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), .16, .5, .92); composer.addPass(bloom);
+  composer.addPass(new OutputPass());
+  const tgt = new THREE.Vector3(); const dir = new THREE.Vector3();
+  function rigAndRender(set) {
+    cam.getWorldDirection(dir);
+    // focus distance: first opaque hit along view ray is costly; use camera-target distance from set (stored by setCam)
+    const fd = cam.userData.focus ?? 4;
+    tgt.copy(cam.position).addScaledVector(dir, fd);
+    set.rim.target.position.copy(tgt); set.rim.position.copy(tgt).addScaledVector(dir, 6).add(new THREE.Vector3(0, 4, 0));
+    set.fill.position.copy(cam.position).add(new THREE.Vector3(0, .4, 0)).addScaledVector(dir, Math.min(fd * .4, 1.5));
+    rp.scene = set.scene; bokeh.scene = set.scene;
+    bokeh.uniforms.focus.value = fd; bokeh.uniforms.aperture.value = (cam.userData.ap ?? .0045) / Math.max(.8, fd); bokeh.uniforms.maxblur.value = .009;
+    composer.render();
+  }
+  window.__test = { sets, cam, rigAndRender, comp: null }; window.handPos = () => { const v = new THREE.Vector3(); const r = []; for (const f of [sets.ws.A, sets.ws.boss]) { f.J.handR.getWorldPosition(v); r.push(v.toArray().map(x => +x.toFixed(2))); } return r; };
   const map = {
     s1: [sets.av, (t) => sets.av.update(t, cam)],
     s2: [sets.ws, (t) => sets.ws.update(t, cam, 's2')],
@@ -53,7 +82,7 @@ async function init() {
     const c = chunks.find(c => t >= c.t0 - .02 && t < c.t1); if (!c) return;
     const sp = c.line.speaker;
     const age = t - c.t0; const s = 1 + .14 * (1 - eo(clamp(age / .12)));
-    const y = H * .69;
+    const y = H * .64;
     cx.save(); cx.translate(W / 2, y); cx.scale(s, s);
     cx.font = '96px Anton'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.lineJoin = 'round';
     const words = c.words.map(w => w.w.toUpperCase());
@@ -126,8 +155,9 @@ async function init() {
     const lt = t - s.start;
     const id = s.id + fn(lt);
     if (id !== lastId) { lastCut = t; lastId = id; }
+    setGT(t); life();
     set.sky.position.copy(cam.position);
-    renderer.render(set.scene, cam);
+    rigAndRender(set);
     // punch-in on cuts + flash
     const since = t - lastCut; const punch = 1 + .05 * (1 - eo(clamp(since / .22)));
     cx.save(); cx.translate(W / 2, H / 2); cx.scale(punch, punch); cx.drawImage(renderer.domElement, -W / 2, -H / 2); cx.restore();

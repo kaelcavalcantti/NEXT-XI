@@ -1,32 +1,64 @@
 import * as THREE from 'three';
 import { Batch, BOX, CYL, CYL8, SPH, CONE, mat, mesh, grp, R, rnd, pick, keys, sm, clamp, lerp, eio, eo, lin, makeSky, addLights, brickTex, plasterTex, concreteTex, asphaltTex, cobbleTex, woodTex, textTex, billTex, portraitTex, stripeTex } from './lib.js';
-import { figure, face, walk, sit, suv, classic, beetle, bus, cashStack, photoFrame, phone } from './actors.js';
+import { figure, face, walk, sit, hairVoluminous, hairSlick, hairBuzz, suv, classic, beetle, bus, cashStack, photoFrame, phone } from './actors.js';
 import { mats, building, wire, papelLine, palm, streetLamp, cathedral, flatten } from './build.js';
 
 const PI = Math.PI;
 export const ORANGE = 0xD97757;
 
 // ---------- characters ----------
+const shBox = new THREE.BoxGeometry(1, 1, 1);
+function dressMechanic(sp, { M, top, bw }) {
+  const dark = new THREE.MeshStandardMaterial({ color: 0x8e2416, roughness: .75 });
+  const tee = new THREE.MeshStandardMaterial({ color: 0x2a2422, roughness: .85 });
+  // undershirt V + collar flaps
+  M(shBox, tee, sp, [0, .47, .105], [.1, .08, .02], [-.35, 0, 0]);
+  M(new THREE.TorusGeometry(.085, .018, 8, 28, PI * 1.5), dark, sp, [0, .515, 0], [1, 1, .85], [PI / 2, 0, PI * .25 + PI]);
+  for (const s of [-1, 1]) M(shBox, dark, sp, [s * .045, .47, .118], [.05, .012, .06], [-1.0, s * .35, s * .55]);
+  // zipper / placket, pocket, patch, belt
+  M(shBox, dark, sp, [0, .24, .128], [.018, .38, .01], [-.05, 0, 0]);
+  M(shBox, dark, sp, [.085, .32, .127], [.075, .07, .01], [-.08, 0, 0]);
+  const pt = textTex([{ t: 'ALEJANDRO', font: '64px "Bebas Neue"', color: '#B4301E' }], { bg: '#F2ECE0', w: 256, h: 96, grain: false });
+  M(shBox, new THREE.MeshStandardMaterial({ map: pt, roughness: .8 }), sp, [-.085, .33, .128], [.08, .03, .006], [-.08, 0, 0]);
+  M(new THREE.CylinderGeometry(.168, .168, .04, 32), new THREE.MeshStandardMaterial({ color: 0x2a1a12, roughness: .5 }), sp, [0, .03, 0], [bw * 1.01, 1, .67]);
+  M(shBox, new THREE.MeshStandardMaterial({ color: 0xc9a24a, roughness: .3, metalness: 1 }), sp, [0, .03, .113], [.05, .035, .01]);
+}
+function dressSuit(tieCol, shirtCol) {
+  return (sp, { M, top }) => {
+    const shirt = new THREE.MeshStandardMaterial({ color: shirtCol, roughness: .55 });
+    const lap = new THREE.MeshPhysicalMaterial({ color: 0x101014, roughness: .35, sheen: .6, sheenColor: new THREE.Color(0xffb080) });
+    M(shBox, shirt, sp, [0, .4, .118], [.11, .24, .02], [-.22, 0, 0]);
+    for (const s of [-1, 1]) { M(shBox, lap, sp, [s * .065, .36, .13], [.05, .26, .015], [-.18, 0, s * -.35]); M(shBox, shirt, sp, [s * .035, .505, .1], [.06, .03, .05], [-.5, s * .4, s * .4]); }
+    if (tieCol) {
+      const tie = new THREE.Shape(); tie.moveTo(-.016, 0); tie.lineTo(.016, 0); tie.lineTo(.03, -.2); tie.lineTo(0, -.24); tie.lineTo(-.03, -.2); tie.closePath();
+      const tm = new THREE.MeshPhysicalMaterial({ color: tieCol, roughness: .35, sheen: .8, sheenColor: new THREE.Color(0xff7060) });
+      M(new THREE.ExtrudeGeometry(tie, { depth: .008, bevelEnabled: false }), tm, sp, [0, .47, .126], [1, 1, 1], [-.2, 0, 0]);
+      M(new THREE.SphereGeometry(1, 16, 12), tm, sp, [0, .48, .125], [.022, .02, .014]);
+    }
+    for (const y of [.16, .26]) M(new THREE.CylinderGeometry(.01, .01, .006, 12), new THREE.MeshStandardMaterial({ color: 0x050505, roughness: .3 }), sp, [.012, y, .125], [1, 1, 1], [PI / 2, 0, 0]);
+    M(shBox, new THREE.MeshStandardMaterial({ color: 0x9c1b16, roughness: .5 }), sp, [-.1, .37, .124], [.05, .025, .01], [-.1, 0, 0]); // pocket square
+  };
+}
 export function makeAlejandro() {
-  const f = figure({ top: ORANGE, legs: ORANGE, sleeve: ORANGE, fore: 0xb97c55, skin: 0xb97c55, straps: 0xB4553A, collar: 0xEFE8DC, hairStyle: 'quiff', hair: 0x1a110c, shoe: 0x4a2e1c, joint: 0x8a4a30, outline: true });
-  // wrench in right hand
-  const w = grp(f.J.handR, [0, -.06, .03]); w.visible = false;
+  const f = figure({ top: 0xC33A22, legs: 0xC33A22, skin: 0xc98a62, hair: 0x3d2516, iris: 0x6b3c1a, hairFn: hairVoluminous, dress: dressMechanic, shoe: 0x2a1a10, headScale: .14, eyeR: .23, cuff: new THREE.MeshStandardMaterial({ color: 0x8e2416, roughness: .75 }) });
+  const w = grp(f.J.handR, [0, -.07, .03]); w.visible = false;
   const steel = mat(0xc9c4bc, { r: .25, m: 1 });
   mesh(BOX, steel, w, [0, -.08, 0], [.022, .22, .035]);
   mesh(new THREE.TorusGeometry(.03, .012, 6, 14), steel, w, [0, -.2, 0], [1, 1, 1], [PI / 2, 0, 0]);
   f.wrench = w;
-  // rag in back pocket
-  mesh(BOX, mat(0xC9302C, { r: .9 }), f.J.hips, [.08, -.05, -.13], [.08, .14, .02]);
+  mesh(BOX, mat(0xE8D8B8, { r: .9 }), f.J.hips, [.09, -.04, -.13], [.08, .14, .02]); // rag in back pocket
   return f;
 }
 export function makeBoss() {
-  return figure({ top: 0x1b1a20, legs: 0x1b1a20, sleeve: 0x1b1a20, fore: 0x1b1a20, skin: 0xa86e4a, tie: 0x8a1c14, shirt: 0x0d0d0f, hat: 0x141414, glasses: true, mustache: true, hair: 0x120c08, chain: true, watch: true, cuffs: 0xe9e2d4, bulk: 1.05, joint: 0x101014, shoe: 0x0a0a0a });
+  return figure({ top: 0x17171c, legs: 0x17171c, skin: 0xb07450, hair: 0x15100c, brow: 0x15100c, hairFn: hairSlick, dress: dressSuit(0xA81E18, 0x0c0c0e), glasses: true, mustache: true, watch: true, ring: true, glossyShoes: true, shoe: 0x080808, bulk: 1.06, headScale: .14, headShape: { jaw: .7, cheek: .8, chin: .6 }, browT: .055, mouthW: .4, cuff: new THREE.MeshStandardMaterial({ color: 0x0c0c0e, roughness: .55 }) });
 }
 export function makeBruiser() {
-  return figure({ top: 0x3a3a44, legs: 0x3a3a44, sleeve: 0x3a3a44, fore: 0x3a3a44, skin: 0x8f5c3e, tie: 0x111111, shirt: 0x141414, glasses: true, hair: 0x120c08, bulk: 1.28, joint: 0x1a1a1e, shoe: 0x0a0a0a });
+  return figure({ top: 0x33333b, legs: 0x2a2a30, skin: 0x93603f, hair: 0x120c08, hairFn: hairBuzz, dress: dressSuit(null, 0x111111), glasses: true, bulk: 1.25, headScale: .138, headShape: { jaw: .45, cheek: 1.1, chin: .5 }, browT: .06, shoe: 0x080808 });
 }
 
 function setCam(cam, p, l, fov = 45, roll = 0) {
+  cam.userData.focus = Math.hypot(p[0] - l[0], p[1] - l[1], p[2] - l[2]);
+  if (cam.userData.focus < 2.6 && l[1] > 1.35 && !cam.userData.noShift) l = [l[0], l[1] - Math.min(.16, .1 * cam.userData.focus), l[2]]; // keep faces in the upper frame, clear of captions
   cam.position.set(...p); cam.up.set(Math.sin(roll), Math.cos(roll), 0); cam.lookAt(...l); cam.fov = fov; cam.updateProjectionMatrix();
 }
 function spinWheels(v, dist, r = .42) { for (const w of v.wheels) w.userData.spin.rotation.x = dist / r; }
@@ -34,7 +66,7 @@ function mouthEnv(env, lt0, lt) { if (!env) return 0; const i = Math.floor((lt -
 
 function baseScene(env, sunDir, o = {}) {
   const scene = new THREE.Scene(); scene.environment = env; scene.environmentIntensity = o.envI ?? .35;
-  const sky = makeSky(sunDir); scene.add(sky); scene.userData.sky = sky;
+  const sky = makeSky(sunDir, true); scene.add(sky); scene.userData.sky = sky;
   const L = addLights(scene, sunDir, o); scene.background = new THREE.Color(0xE0481E);
   return { scene, sky, L };
 }
@@ -259,7 +291,7 @@ export function setWorkshop(env, TL) {
         setCam(cam, [-1.45, 1.35, -3.15 + u * .08], [-1.9, 1.0, -3.8], 38);
       } else if (t < S2[3]) {
         id = 'c'; const u = (t - S2[2]) / (S2[3] - S2[2]);
-        setCam(cam, keys(u, [[0, [-3.3, 1.55, -4.7]], [1, [-3.0, 1.3, -4.5]]], lin), keys(u, [[0, [-3.35, 1.12, -3.95]], [.55, [-3.2, 1.08, -3.9]], [1, [-2.85, .97, -3.85]]]), keys(u, [[0, 34], [1, 30]]));
+        setCam(cam, keys(u, [[0, [-3.3, 1.55, -4.7]], [.5, [-3.2, 1.5, -4.6]], [1, [-2.8, 1.6, -4.4]]], eio), keys(u, [[0, [-3.35, 1.12, -3.95]], [.5, [-3.3, 1.1, -3.95]], [1, [-2.85, .88, -3.85]]]), keys(u, [[0, 34], [1, 36]]));
       } else {
         id = 'd'; const u = t - S2[3];
         // he straightens up, looks at the bench, eyes pop
@@ -292,18 +324,18 @@ export function setWorkshop(env, TL) {
         A.J.spine.rotation.x = .2; A.J.head.rotation.x = .35; A.J.head.rotation.y = -.3;
         A.J.shR.rotation.x = -.6; A.J.elR.rotation.x = -.8;
         face(A, { worry: .7, brow: .2, lookY: -1 });
-        setCam(cam, keys(u, [[0, [-2.75, 1.85, -5.35]], [1, [-2.95, 1.6, -4.95]]], lin), keys(u, [[0, [-3.0, 1.0, -3.6]], [1, [-3.3, 1.1, -3.8]]]), 42);
+        setCam(cam, keys(u, [[0, [-3.0, 1.8, -5.3]], [1, [-3.15, 1.62, -5.0]]], lin), keys(u, [[0, [-3.3, 1.05, -3.9]], [1, [-3.35, 1.12, -3.95]]]), 38);
         benchLight.intensity = 6;
       } else if (t < S4[3]) {
         id = 'c'; const u = t - S4[2];
         // handshake over the bench
         A.J.shR.rotation.x = -1.25; A.J.elR.rotation.x = -.2; A.J.shR.rotation.z = .1;
-        boss.root.position.set(-3.0, 0, -3.3); boss.root.rotation.y = PI; boss.J.spine.rotation.x = .2; A.J.spine.rotation.x = .25;
+        boss.root.position.set(-3.0, 0, -3.43); boss.root.rotation.y = PI; A.root.position.z = -4.62; A.curl = { L: .35, R: .7 }; boss.curl = { L: .35, R: .7 }; boss.J.spine.rotation.x = .2; A.J.spine.rotation.x = .25;
         boss.J.shR.rotation.x = -1.2; boss.J.elR.rotation.x = -.25; boss.J.shR.rotation.z = -.2;
         const shake = Math.sin(u * 14) * .12 * sm(.2, .4, u);
         A.J.shR.rotation.x += shake; boss.J.shR.rotation.x += shake;
         face(A, { brow: .1, smile: .4 });
-        setCam(cam, keys(u, [[0, [-1.55, 1.38, -4.25]], [1.8, [-1.7, 1.33, -4.15]]], lin), [-2.8, 1.28, -4.05], 44, -.1);
+        cashG.visible = false; setCam(cam, keys(u, [[0, [-1.75, 1.28, -3.0]], [1.8, [-1.9, 1.25, -3.15]]], lin), [-2.7, 1.02, -4.0], 38, -.08);
       } else {
         id = 'd'; const u = t - S4[3];
         A.wrench.visible = true; A.J.shR.rotation.x = -.5; A.J.shR.rotation.z = -.7 - .15 * sm(.3, .6, u); A.J.elR.rotation.x = -1.9;
@@ -315,7 +347,7 @@ export function setWorkshop(env, TL) {
     L.key.follow([0, 1, -1], 12);
     return id;
   }
-  return { scene, update, sky };
+  return { scene, update, sky, A, boss };
 }
 
 // =====================================================================
@@ -655,7 +687,7 @@ export function setGarage(env, TL) {
         // dolly zoom on face
         const e = eio(clamp(u / .9));
         const d = lerp(3.0, .9, e); const fovFor = dd => 2 * Math.atan(.36 / dd) * 180 / PI;
-        setCam(cam, [0.05, 1.73, -20.72 + d], [0.05, 1.73, -20.72], fovFor(d), 0);
+        cam.userData.noShift = true; setCam(cam, [0.05, 1.6, -20.72 + d], [0.05, 1.6, -20.72], fovFor(d), 0); cam.userData.noShift = false;
         L.key.follow([0, 0, -20], 8);
       }
     }

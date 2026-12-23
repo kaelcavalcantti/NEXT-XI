@@ -1,4 +1,4 @@
-import { createRequire } from 'module'; const require = createRequire('/usr/lib/'); const { chromium } = (()=>{ try { return require('playwright'); } catch(e) { return createRequire(process.execPath)('playwright'); } })();
+import { createRequire } from 'module'; const require = createRequire(import.meta.url); const { chromium } = require('/opt/node-tools/node_modules/playwright');
 import fs from 'fs';
 const [,, mode, a, b, out] = process.argv;
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-gpu-sandbox'] });

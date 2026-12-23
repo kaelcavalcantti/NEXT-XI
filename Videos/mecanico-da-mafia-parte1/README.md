@@ -1,8 +1,12 @@
 # E se você fosse o mecânico da máfia? — Parte 1: O Acordo
 
-Vídeo vertical 9:16 (1080×1920, 30 fps, ~62 s) no estilo "Technicolor 3D Stage Set":
-céu pintado laranja-avermelhado (#E0481E) com faixas de nuvem douradas, sol baixo e quente com sombras longas,
-preenchimento frio, bonecos-manequim, e Alejandro como único herói em laranja (#D97757) com contorno preto.
+Vídeo vertical 9:16 (1080×1920, 30 fps, ~62 s). **Versão 2** — reconstruída na identidade visual da referência:
+animação 3D estilizada em tons de laranja, vermelho queimado e âmbar, luz de pôr do sol com recorte quente,
+profundidade de campo e bloom. Personagens remodelados (`source/chars.js`): cabeças esculpidas, olhos grandes
+com íris, pupila, brilho e pálpebras (piscam), sobrancelhas expressivas, boca com sincronia labial, mãos com dedos,
+cabelo volumoso (Alejandro, uniforme vermelho) e penteado para trás (chefe: óculos escuros, bigode, terno preto,
+camisa preta, gravata vermelha, relógio dourado, anel — **sem chapéu**). A v1 (estilo Technicolor com bonecos)
+continua no histórico do git.
 
 **Arquivo final:** `mecanico-da-mafia-parte1.mp4`
 
